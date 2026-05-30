@@ -1,0 +1,7 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+pyspark
+boto3
+numba

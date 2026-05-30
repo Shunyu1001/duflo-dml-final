@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.Rhistory
+.DS_Store
+aws_run_manifest.json
