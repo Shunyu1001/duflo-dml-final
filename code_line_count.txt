@@ -1,0 +1,9 @@
+Python line count after ML comparison and GPU nuisance-training update:
+  179 aws_submit_emr.py
+  144 make_report.py
+  152 run_gpu_dml.py
+  486 run_local.py
+  165 run_numba_bootstrap.py
+  194 run_repeated_splits.py
+  255 run_spark_aws.py
+ 1575 total
