@@ -1,0 +1,30 @@
+<html><head><meta charset='utf-8'><title>Duflo DML Report</title>
+<style>body{font-family:Arial;max-width:960px;margin:40px auto;line-height:1.5} table{border-collapse:collapse} td,th{border:1px solid #ccc;padding:5px 8px} code{background:#eee;padding:2px}</style>
+</head><body>
+<h1>Duflo DID/IV + DML-PLIV Results Report</h1>
+<h2>Project summary</h2>
+<p>This project estimates a DML-PLIV version of the Duflo (2001) INPRES design. The classical layer runs Duflo-style DID/IV estimates. The DML layer cross-fits machine-learning predictions of log wages, schooling, and instruments from controls, then computes the residualized IV moment.</p>
+<h2>Main estimates</h2>
+<table>
+<tr><th>instrument_set</th><th>layer</th><th>learner</th><th>theta_iv</th><th>first_stage_F</th><th>first_stage_pi</th><th>reduced_form_rho</th><th>n</th></tr>
+<tr><td>simple</td><td>classical</td><td>linear_controls</td><td>0.0752</td><td>21.5235</td><td>0.1959</td><td>0.0147</td><td>31061.0000</td></tr>
+<tr><td>simple</td><td>dml</td><td>ridge</td><td>0.0875</td><td>25.3877</td><td>0.2134</td><td>0.0187</td><td>31061.0000</td></tr>
+</table>
+<img src='main_iv_estimates.png' style='max-width:100%;'>
+<h2>DML learner comparison</h2>
+<p>This table compares `theta_DML_IV` when the nuisance functions are estimated by different ML methods.</p>
+<table>
+<tr><th>instrument_set</th><th>learner</th><th>theta_iv</th><th>first_stage_F</th><th>first_stage_pi</th><th>reduced_form_rho</th><th>n</th></tr>
+<tr><td>simple</td><td>ridge</td><td>0.0875</td><td>25.3877</td><td>0.2134</td><td>0.0187</td><td>31061.0000</td></tr>
+</table>
+<h2>Repeated-split stability</h2>
+<p>_No data available._</p>
+<h2>Numba bootstrap summary</h2>
+<p>_No data available._</p>
+<h2>Interpretation checklist</h2>
+<p>1. Check that the first-stage F-statistic is not close to zero.</p>
+<p>2. Compare classical IV and DML-IV estimates under the same instrument.</p>
+<p>3. Treat the simple instrument as the clearest DID/Wald design.</p>
+<p>4. Treat age-specific instruments as a richer Duflo-style robustness check.</p>
+<p>5. Use Ridge as the main DML learner; use Lasso/GBT/RF as programming robustness.</p>
+</body></html>

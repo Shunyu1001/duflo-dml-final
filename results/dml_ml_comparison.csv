@@ -1,0 +1,2 @@
+instrument_set,learner,theta_iv,first_stage_F,first_stage_pi,reduced_form_rho,wald_rho_over_pi,n,q_instruments,sample
+simple,ridge,0.08750857863391008,25.387694851262566,0.21338013616407703,0.018672592424428577,0.0875085786339101,31061,1,ages 2--6 vs 12--17
